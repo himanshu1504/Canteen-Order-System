@@ -1,0 +1,128 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    background: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #007bff;
+    margin-bottom: 30px;
+}
+
+h2 {
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+    margin-top: 20px;
+}
+
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.menu-item-button {
+    background-color: #28a745; /* Green */
+    color: white;
+    border: none;
+    padding: 15px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background-color 0.2s;
+}
+
+.menu-item-button:hover {
+    background-color: #218838;
+}
+
+
+#order-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+#order-table th, #order-table td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+#order-table th {
+    background-color: #f2f2f2;
+}
+
+#total-area {
+    text-align: right;
+    margin-top: 20px;
+    font-size: 1.2em;
+}
+
+
+.actions {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.actions button {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    margin: 0 10px;
+}
+
+.actions button:first-child {
+    background-color: #007bff;
+    color: white;
+}
+
+.actions button:first-child:hover {
+    background-color: #0056b3;
+}
+
+.reset-button {
+    background-color: #dc3545; /* Red */
+    color: white;
+}
+.reset-button:hover {
+    background-color: #c82333;
+}
+
+
+@media print {
+    body * {
+        visibility: hidden;
+    }
+    #order-section, #order-section * {
+        visibility: visible;
+    }
+    .actions, #daily-record {
+        display: none; 
+    }
+    #order-section {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        padding: 0;
+        box-shadow: none;
+    }
+}

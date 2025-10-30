@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Canteen Order System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Canteen Quick Order</h1>
+
+        <div id="menu" class="menu-grid">
+            </div>
+
+        <div id="order-section">
+            <h2>Current Order</h2>
+            <table id="order-table">
+                <thead>
+                    <tr>
+                        <th>Item</th>
+                        <th>Quantity</th>
+                        <th>Price</th>
+                        <th>Subtotal</th>
+                    </tr>
+                </thead>
+                <tbody id="cart-items">
+                    </tbody>
+            </table>
+            <div id="total-area">
+                <p><strong>Grand Total: ₹ <span id="grand-total">0.00</span></strong></p>
+            </div>
+            
+            <div class="actions">
+                <button onclick="printBill()">Print Bill</button>
+                <button onclick="resetOrder()" class="reset-button">New Order</button>
+            </div>
+            
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
